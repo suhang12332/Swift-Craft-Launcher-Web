@@ -70,7 +70,7 @@ const HeroSection = ({ versionNumber }) => {
                     <Image
                       width={128}
                       height={128}
-                      src={config.assets.appIcon128}
+                      src={config.assets.appIcon256}
                       alt="Swift Craft Launcher app icon"
                       priority
                     />

@@ -2,8 +2,9 @@
   "host": "https://web.scl.isiah.top",
   "title": "Swift Craft Launcher",
   "assets": {
-    "appIcon32": "https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt1x.png",
-    "appIcon128": "https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac128pt2x.png"
+    "appIcon32": "https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac32pt2x.png",
+    "appIcon128": "https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac128pt2x.png",
+    "appIcon256": "https://swift-craft-launcher-api.pages.dev/api/assets/SwiftCraftLauncher/Assets.xcassets/AppIcon.appiconset/mac256pt2x.png"
   },
   "pages": {
     "/": {
